@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petvora | Friendly Dog Training Basics, One Lesson at a Time</title>
+<meta name="description" content="Petvora is an independent reading space about dog training: six gentle lessons covering name recognition, sit, come, loose-lead walking and calm manners using positive rewards.">
+
+<!-- Google AdSense / Google Ads script: paste your site code here (inside head) -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{--yellow:#F7D447;--yellow-l:#FFF6CC;--char:#1D1D1D;--green:#2E9E5B;--green-d:#217A45;--white:#fff;--text:#2B2B2B;--muted:#626262;--line:#EADFA8;--line2:#E6E6E6;--r:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--white);color:var(--text);line-height:1.75;font-size:17px;width:100%;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--green-d)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--char);outline-offset:3px}
+h1,h2,h3{font-family:'Fredoka',system-ui,sans-serif;font-weight:600;line-height:1.12;color:var(--char)}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 28px}
+.narrow{max-width:780px}
+header{background:var(--yellow)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--char)}
+.brand span{font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.7rem}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{color:#3d3a22;text-decoration:none;font-weight:600;font-size:.94rem}
+nav a:hover{text-decoration:underline}
+.hero{background:var(--yellow);padding:30px 0 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:end}
+.hero-text{padding:34px 0 70px}
+.hero h1{font-size:clamp(2.7rem,5.6vw,4.6rem);margin-bottom:18px}
+.hero p{font-size:1.14rem;max-width:520px;margin-bottom:26px;color:#3b3920}
+.btn{display:inline-block;background:var(--char);color:#fff;text-decoration:none;padding:15px 32px;border-radius:50px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.05rem;transition:background .2s}
+.btn:hover{background:var(--green-d)}
+.hero-img{border-radius:var(--r) var(--r) 0 0;overflow:hidden;background:#d8b93a}
+.hero-img img{width:100%;height:470px;object-fit:cover}
+.prog{background:var(--char);color:#fff;padding:22px 0}
+.prog .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.prog b{font-family:'Fredoka',sans-serif;font-size:1.1rem;white-space:nowrap}
+.steps{display:flex;gap:8px;flex:1;min-width:260px}
+.steps i{flex:1;height:10px;border-radius:5px;background:#3d3d3d;display:block}
+.steps i:nth-child(1),.steps i:nth-child(2),.steps i:nth-child(3){background:var(--yellow)}
+.prog span{font-size:.9rem;color:#CFCFCF}
+section{padding:80px 0}
+.tint{background:var(--yellow-l)}
+.sec-head{max-width:700px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(2rem,3.6vw,2.9rem);margin-bottom:12px}
+.sec-head p{color:var(--muted)}
+.intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.intro h2{font-size:clamp(2rem,3.4vw,2.8rem)}
+.intro p{margin-bottom:18px;color:var(--muted)}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.rl{background:var(--white);border:2px solid var(--char);border-radius:var(--r);padding:26px 22px}
+.rl h3{font-size:1.35rem;margin-bottom:8px}
+.rl p{font-size:.95rem;color:var(--muted);line-height:1.62}
+.lesson{display:grid;grid-template-columns:150px 1fr 340px;gap:32px;padding:36px 0;border-top:2px solid var(--char);align-items:start}
+.lesson:last-of-type{border-bottom:2px solid var(--char)}
+.num{font-family:'Fredoka',sans-serif;font-weight:700;font-size:5.5rem;line-height:.9;color:var(--yellow);-webkit-text-stroke:2px var(--char)}
+.lesson small{display:block;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem;color:var(--green-d);margin-bottom:4px}
+.lesson h3{font-size:1.9rem;margin-bottom:10px}
+.lesson p{color:var(--muted);margin-bottom:12px}
+.how{background:var(--yellow-l);border-radius:var(--r);padding:22px 24px}
+.how b{font-family:'Fredoka',sans-serif;font-size:1.05rem;display:block;margin-bottom:6px}
+.how ol{padding-left:20px;color:var(--text);font-size:.96rem}
+.how li{padding:2px 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.pic{border-radius:var(--r);overflow:hidden;background:#d8b93a}
+.pic img{width:100%;height:100%;min-height:420px;object-fit:cover}
+.split h2{font-size:clamp(1.9rem,3.2vw,2.6rem);margin-bottom:16px}
+.split p{color:var(--muted);margin-bottom:16px}
+.tbl-wrap{overflow-x:auto;border:2px solid var(--char);border-radius:var(--r);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{text-align:left;padding:15px 20px;border-bottom:1px solid var(--line2);font-size:.96rem;vertical-align:top}
+th{background:var(--char);color:#fff;font-family:'Fredoka',sans-serif;font-weight:500}
+tr:last-child td{border-bottom:none}
+td:first-child{font-weight:600;color:var(--char)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gal figure{margin:0}
+.gal .ph{border-radius:var(--r);overflow:hidden;background:#d8b93a}
+.gal img{width:100%;height:260px;object-fit:cover}
+.gal figcaption{font-size:.92rem;color:var(--muted);padding-top:10px}
+details{border-bottom:1px solid var(--line2);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:20px;color:var(--char)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--green)}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:14px;color:var(--muted)}
+.ad-slot{width:100%;max-width:1200px;margin:0 auto;padding:30px 28px;min-height:120px;text-align:center}
+.disclaimer{background:var(--yellow-l);border:2px solid var(--char);border-radius:var(--r);padding:30px 34px}
+.disclaimer h3{font-size:1.5rem;margin-bottom:10px}
+.disclaimer p{color:var(--muted);font-size:.96rem;margin-bottom:10px}
+footer{background:var(--char);color:#B9B9B9;padding:56px 0 32px}
+.foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:32px}
+footer .brand,footer .brand span{color:#fff}
+.foot p{max-width:420px;font-size:.95rem;margin-top:14px}
+.foot ul{list-style:none}
+.foot li{margin-bottom:10px}
+.foot a{color:#fff;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.16);padding-top:20px;font-size:.88rem}
+@media(max-width:960px){
+nav{display:none}
+.hero-grid,.intro,.split{grid-template-columns:1fr;gap:30px}
+.hero-text{padding-bottom:10px}
+.hero-img img{height:300px}
+.rules{grid-template-columns:1fr 1fr}
+.lesson{grid-template-columns:1fr;gap:12px}
+.num{font-size:4rem}
+.gal{grid-template-columns:1fr}
+.gal img{height:230px}
+.pic img{min-height:280px}
+section{padding:54px 0}
+}
+@media(max-width:560px){.rules{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Petvora home">
+      <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1D1D1D"/><ellipse cx="20" cy="25" rx="7" ry="6" fill="#F7D447"/><circle cx="11.5" cy="18" r="3" fill="#F7D447"/><circle cx="16" cy="12.5" r="3" fill="#F7D447"/><circle cx="24" cy="12.5" r="3" fill="#F7D447"/><circle cx="28.5" cy="18" r="3" fill="#F7D447"/></svg>
+      <span>Petvora</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#rules">Golden rules</a></li>
+        <li><a href="#lessons">Lessons</a></li>
+        <li><a href="#fixes">Common issues</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>Train with treats, patience and a smile.</h1>
+      <p>Petvora is an independent reading space about dog training. Follow six gentle lessons that use positive rewards to build good manners and a happy partnership.</p>
+      <a class="btn" href="#lessons">Go to lesson 1</a>
+    </div>
+    <div class="hero-img"><img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=1000&q=80" alt="Attentive dog looking up for a treat" loading="eager"></div>
+  </div>
+</div>
+<div class="prog">
+  <div class="wrap">
+    <b>Your learning path</b>
+    <div class="steps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <span>6 short lessons, at your own pace</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap intro">
+    <h2>Why Petvora exists</h2>
+    <div>
+      <p>Dogs are eager to learn, but they cannot read our minds. Many frustrations at home, from pulling on the lead to jumping on guests, come from dogs simply not knowing what we want.</p>
+      <p>Petvora was created to explain training in small, friendly steps. Each lesson teaches one skill using rewards, patience and short sessions, so both you and your dog enjoy the process.</p>
+      <p>We do not sell training products or courses, and we do not offer professional behaviour advice. For serious concerns, a qualified trainer or veterinary behaviourist is the right place to turn.</p>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 1: paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="rules" class="tint" style="padding-top:56px">
+  <div class="wrap">
+    <div class="sec-head"><h2>Four golden rules</h2><p>Keep these in mind during every lesson.</p></div>
+    <div class="rules">
+      <div class="rl"><h3>Reward what you like</h3><p>Praise or a small treat right after the right behaviour makes it more likely to repeat.</p></div>
+      <div class="rl"><h3>Keep it short</h3><p>Five to ten minute sessions hold a dog's attention far better than one long session.</p></div>
+      <div class="rl"><h3>Be consistent</h3><p>Use the same cue word and expect the same behaviour from everyone in the home.</p></div>
+      <div class="rl"><h3>Stay patient</h3><p>If your dog struggles, go back a step. Never shout or punish, as it creates fear, not understanding.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="lessons">
+  <div class="wrap">
+    <div class="sec-head"><h2>The six lessons</h2><p>Do them in order and practise each for a few days before moving on.</p></div>
+
+    <div class="lesson"><div class="num">1</div><div><small>Lesson one</small><h3>Name and attention</h3><p>Teach your dog that hearing their name means something good is coming. This becomes the foundation for everything else.</p></div><div class="how"><b>How to practise</b><ol><li>Say the name once, cheerfully</li><li>When your dog looks at you, say "yes" and reward</li><li>Repeat in quiet places, then busier ones</li></ol></div></div>
+
+    <div class="lesson"><div class="num">2</div><div><small>Lesson two</small><h3>Sit</h3><p>A simple, useful cue that helps with calm greetings and waiting at doors or kerbs.</p></div><div class="how"><b>How to practise</b><ol><li>Hold a treat just above your dog's nose</li><li>Slowly move it back over the head</li><li>When their bottom touches the floor, reward</li></ol></div></div>
+
+    <div class="lesson"><div class="num">3</div><div><small>Lesson three</small><h3>Come when called</h3><p>One of the most important skills. Make coming to you the best thing that happens all day.</p></div><div class="how"><b>How to practise</b><ol><li>Start at a short distance indoors</li><li>Call cheerfully and show a treat</li><li>Reward generously, then add distance slowly</li></ol></div></div>
+
+    <div class="lesson"><div class="num">4</div><div><small>Lesson four</small><h3>Stay and wait</h3><p>Teach patience with tiny steps. Waiting for meals or before leaving the car helps keep dogs safe.</p></div><div class="how"><b>How to practise</b><ol><li>Ask for a sit, then say "wait"</li><li>Pause for one second, then reward</li><li>Gradually build time and distance</li></ol></div></div>
+
+    <div class="lesson"><div class="num">5</div><div><small>Lesson five</small><h3>Loose-lead walking</h3><p>Walks are more enjoyable when the lead is slack. This takes patience and plenty of rewards.</p></div><div class="how"><b>How to practise</b><ol><li>Reward your dog for staying beside you</li><li>If the lead goes tight, stop and wait</li><li>Move on only when it is loose again</li></ol></div></div>
+
+    <div class="lesson"><div class="num">6</div><div><small>Lesson six</small><h3>Leave it</h3><p>A helpful cue for ignoring things on the floor or on the table, keeping your dog safe.</p></div><div class="how"><b>How to practise</b><ol><li>Hold a treat in a closed hand</li><li>Wait until your dog stops sniffing</li><li>Reward from the other hand</li></ol></div></div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap split">
+    <div class="pic"><img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?auto=format&fit=crop&w=900&q=80" alt="Puppy sitting and looking up" loading="lazy"></div>
+    <div>
+      <h2>Why rewards beat scolding</h2>
+      <p>Dogs repeat behaviour that brings good results. When a behaviour is followed by something they enjoy, such as a treat, praise or play, they are more likely to do it again.</p>
+      <p>Scolding, on the other hand, often teaches a dog to be wary of us without showing them what to do instead. A calm, reward-based approach builds trust, which makes learning faster and the bond stronger.</p>
+      <p>Timing matters. Reward within a second or two of the behaviour so your dog links the treat to what they just did, and use small treats so sessions do not turn into big meals.</p>
+    </div>
+  </div>
+</section>
+
+<section id="fixes">
+  <div class="wrap">
+    <div class="sec-head"><h2>Everyday puppy challenges</h2><p>Gentle first ideas. For persistent or serious problems, speak with a qualified trainer.</p></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Challenge</th><th>Often because</th><th>Gentle approach</th></tr></thead>
+        <tbody>
+          <tr><td>Chewing things</td><td>Teething and curiosity</td><td>Offer safe chew toys and keep valuables out of reach</td></tr>
+          <tr><td>Jumping up</td><td>Greeting excitement</td><td>Ignore jumping and reward four paws on the floor</td></tr>
+          <tr><td>Pulling on the lead</td><td>Eagerness to explore</td><td>Stop when tight, reward when slack</td></tr>
+          <tr><td>Barking for attention</td><td>It has worked before</td><td>Reward quiet moments and give attention before barking starts</td></tr>
+          <tr><td>Toilet accidents</td><td>Still learning</td><td>Take outside often and reward success without scolding</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="sec-head"><h2>Training in action</h2></div>
+    <div class="gal">
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1551717743-49959800b1f6?auto=format&fit=crop&w=700&q=80" alt="Dog training outdoors with its owner" loading="lazy"></div><figcaption>Short sessions outdoors keep it fun.</figcaption></figure>
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1507146426996-ef05306b995a?auto=format&fit=crop&w=700&q=80" alt="Young puppy looking curious" loading="lazy"></div><figcaption>Puppies learn best through play.</figcaption></figure>
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?auto=format&fit=crop&w=700&q=80" alt="Happy dog on a walk" loading="lazy"></div><figcaption>Calm walks are worth working for.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 2: paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="faq">
+  <div class="wrap narrow">
+    <div class="sec-head"><h2>Common questions</h2></div>
+    <details><summary>Does Petvora sell training products or courses?</summary><p>No. Petvora is an informational website. We do not sell training aids, treats, courses or any other products or services, and we do not give professional behaviour advice.</p></details>
+    <details><summary>How old should a puppy be to start training?</summary><p>Gentle training can begin as soon as a puppy comes home, using short, fun sessions. A vet or qualified trainer can advise on timing for your puppy.</p></details>
+    <details><summary>My dog is older. Can they still learn?</summary><p>Yes. Dogs of all ages can learn new skills, though older dogs may need more patience and shorter sessions.</p></details>
+    <details><summary>When should I ask a professional for help?</summary><p>If your dog shows aggression, extreme fear, or behaviour that worries you, speak to a veterinarian and a qualified trainer or behaviourist as soon as possible.</p></details>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap narrow">
+    <div class="disclaimer" role="note">
+      <h3>Disclaimer</h3>
+      <p>The content on Petvora is provided for general informational and educational purposes only. It is not veterinary, behavioural or professional training advice, and it should not replace the guidance of a qualified veterinarian or trainer.</p>
+      <p>Every dog is different, and age, breed, health and history affect what works. Please consult a veterinarian about your dog's health and a qualified trainer or behaviourist for serious concerns. Images are used for illustration only and do not represent or endorse any specific product, brand or service.</p>
+      <p>Petvora does not sell products or services and makes no guarantees about results from applying the ideas shared here. Any decision you make is your own responsibility. Third-party advertising may appear on this site, and we are not responsible for the content of external advertisers.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" aria-label="Petvora home">
+          <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#F7D447"/><ellipse cx="20" cy="25" rx="7" ry="6" fill="#1D1D1D"/><circle cx="11.5" cy="18" r="3" fill="#1D1D1D"/><circle cx="16" cy="12.5" r="3" fill="#1D1D1D"/><circle cx="24" cy="12.5" r="3" fill="#1D1D1D"/><circle cx="28.5" cy="18" r="3" fill="#1D1D1D"/></svg>
+          <span>Petvora</span>
+        </a>
+        <p>An independent reading space about gentle, reward-based dog training basics.</p>
+      </div>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div class="copy">&copy; 2026 Petvora. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
